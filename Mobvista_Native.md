@@ -15,23 +15,19 @@
 ## Native数据接口接入方法
 ###预加载，开发者可以在前一个页面调用预加载，这样在需要用广告的页面可以快速获取广告，如果你不打算集成第三方SDK，你可以不用添加第三方的UNITID,例如：你不打算集成Admob广告，你可以不用添加ID_ADMOB_UNITID
 ```java
-	public void preloadNative(){
-		MobVistaSDK sdk = MobVistaSDKFactory.getMobVistaSDK();
-		Map<String,Object> preloadMap = new HashMap<String,Object>();
-		preloadMap.put(MobVistaConstans.PROPERTIES_LAYOUT_TYPE, MobVistaConstans.LAYOUT_NATIVE);//广告样式
-		preloadMap.put(MobVistaConstans.ID_FACE_BOOK_PLACEMENT, FACE_BOOK_PLACEMENT); //FB unitId
-		preloadMap.put(MobVistaConstans.PROPERTIES_UNIT_ID, UNIT_ID); //unitId
-		preloadMap.put(MobVistaConstans.ID_ADMOB_UNITID, ADMOB_UNITID); // adMob UnitId
-		preloadMap.put(MobVistaConstans.ID_MY_TARGET_AD_UNITID, MYTARGET); //myTarget UnitId
-		preloadMap.put(MobVistaConstans.PROPERTIES_AD_NUM, 2); //请求广告条数
-		//添加多模板
-		List<Template> list = new ArrayList<Template>();
-		list.add(new Template(MobVistaConstans.TEMPLATE_BIG_IMG, 1));//大图1
-		list.add(new Template(MobVistaConstans.TEMPLATE_MULTIPLE_IMG, 3));//多图3
-		String nativeInfo = MvNativeHandler.getTemplateString(list);
-		preloadMap.put(MobVistaConstans.NATIVE_INFO, nativeInfo);
-		sdk.preload(preloadMap);
-	}
+    MobVistaSDK sdk = MobVistaSDKFactory.getMobVistaSDK();
+    Map<String,Object> preloadMap = new HashMap<String,Object>();
+    preloadMap.put(MobVistaConstans.PROPERTIES_LAYOUT_TYPE, MobVistaConstans.LAYOUT_NATIVE);//广告样式
+    preloadMap.put(MobVistaConstans.ID_FACE_BOOK_PLACEMENT, "1611993839047594_1614040148842963");//fbid  
+    preloadMap.put(MobVistaConstans.ID_MY_TARGET_AD_UNITID, "6590");//MyTarget id
+    preloadMap.put(MobVistaConstans.PREIMAGE,true);//设置为true为预加载图片
+    preloadMap.put(MobVistaConstans.PROPERTIES_UNIT_ID, "12");//unit
+    List<Template> list = new ArrayList<Template>();//为支持多模板需要添加的部分
+    list.add(new Template(MobVistaConstans.TEMPLATE_BIG_IMG, 1));//支持大图模板，每次获取1条
+    list.add(new Template(MobVistaConstans.TEMPLATE_MULTIPLE_IMG, 1));//支持多图模板，每次获取1条
+    String nativeInfo =  MvNativeHandler.getTemplateString(list);//将native_info参数传入
+    preloadMap.put(MobVistaConstans.NATIVE_INFO, nativeInfo);
+    sdk.preload(preloadMap);
 ```
 1.确保sdk已经初始化   
 2.初始化 MvNativeHandler
