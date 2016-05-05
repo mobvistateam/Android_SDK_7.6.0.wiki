@@ -15,6 +15,7 @@
 ## Native数据接口接入方法
 ###预加载，开发者可以在前一个页面调用预加载，这样在需要用广告的页面可以快速获取广告，如果你不打算集成第三方SDK，你可以不用添加第三方的UNITID,例如：你不打算集成Admob广告，你可以不用添加ID_ADMOB_UNITID
 ```java
+public void preload(){
     MobVistaSDK sdk = MobVistaSDKFactory.getMobVistaSDK();
     Map<String,Object> preloadMap = new HashMap<String,Object>();
     preloadMap.put(MobVistaConstans.PROPERTIES_LAYOUT_TYPE, MobVistaConstans.LAYOUT_NATIVE);//广告样式
@@ -28,6 +29,7 @@
     String nativeInfo =  MvNativeHandler.getTemplateString(list);//将native_info参数传入
     preloadMap.put(MobVistaConstans.NATIVE_INFO, nativeInfo);
     sdk.preload(preloadMap);
+}
 ```
 1.确保sdk已经初始化   
 2.初始化 MvNativeHandler
