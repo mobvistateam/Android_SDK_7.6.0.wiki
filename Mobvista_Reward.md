@@ -42,9 +42,9 @@
    MVRewardVideoHandler mMvRewardVideoHandler = new MVRewardVideoHandler(
 				this, UNIT_ID);
 
-		// 监听广告的回调
+			// 用户监听广告的回调
 		mMvRewardVideoHandler.setRewardVideoListener(new RewardVideoListener() {
-
+			
 			@Override
 			public void onVideoLoadSuccess() {
 				Log.e(TAG, "onVideoLoadSuccess");
@@ -60,10 +60,6 @@
 				Log.e(TAG, "onShowFail=" + errorMsg);
 			}
 
-			@Override
-			public void onInitRewardFail() {
-				Log.e(TAG, "onInitRewardFail");
-			}
 
 			@Override
 			public void onAdShow() {
@@ -75,6 +71,7 @@
 					float RewardAmout) {
 				Log.e(TAG, "reward info :" + "RewardName:" + RewardName
 						+ "RewardAmout:" + RewardAmout);
+				//demo自定义的dialog
 				showDialog(RewardName, RewardAmout);
 			}
 		});
