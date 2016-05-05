@@ -1,5 +1,5 @@
-##Native广告注意事项:
-##接入前的准备：
+##Native广告接入方式:
+
 * 1.如果想要展示FaceBook的广告、adMob广告、myTarget广告,请加入以下Jar
 ```
    mobvista_native.jar
