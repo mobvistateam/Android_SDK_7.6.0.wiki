@@ -42,7 +42,7 @@
    MVRewardVideoHandler mMvRewardVideoHandler = new MVRewardVideoHandler(
 				this, UNIT_ID);
 
-		// 用户监听广告的回调
+		// 监听广告的回调
 		mMvRewardVideoHandler.setRewardVideoListener(new RewardVideoListener() {
 
 			@Override
@@ -79,7 +79,7 @@
 			}
 		});
 ```
-* 3.MVRewardVideoHandler一共有3个接口
+* 5.MVRewardVideoHandler一共有3个接口
 ```java
                 //预加载
 			mMvRewardVideoHandler.load();
