@@ -2,6 +2,7 @@
 ##接入前的准备：
 * 1.如果想要展示FaceBook的广告、adMob广告、myTarget广告,请加入以下Jar
 ```
+   mobvista_native.jar
    AudienceNetwork.jar
    google-play-services.jar
    myTarget.jar
