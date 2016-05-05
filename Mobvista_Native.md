@@ -6,13 +6,14 @@
    google-play-services.jar
    myTarget.jar
 ```
+
 ##FaceBook聚合功能特殊说明
 **FaceBook 需要 安卓API版本在 9 或者 9以上**  
 *facebook SDK的下载地址：https://developers.facebook.com/docs/android?locale=zh_CN*  
 *MyTarget SDK的下载地址：https://target.my.com/partners/help/sdk/download/*
 
 ## Native数据接口接入方法
-###预加载，开发者可以在前一个页面调用预加载，这样在需要用广告的页面可以快速获取广告
+###预加载，开发者可以在前一个页面调用预加载，这样在需要用广告的页面可以快速获取广告，如果你不打算集成第三方SDK，你可以不用添加第三方的UnitId,例如：你不打算集成Admob广告，你可以不用添加ID_ADMOB_UNITID
 ```java
 	public void preloadNative(){
 		MobVistaSDK sdk = MobVistaSDKFactory.getMobVistaSDK();
