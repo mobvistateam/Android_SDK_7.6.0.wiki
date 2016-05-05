@@ -37,3 +37,4 @@ The "M" version of MobvistaSDK.
     sdk.init(map, Application application);
 ```
 ## [ 接入Native广告](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/Mobvista_Native)
+## [接入AppWall广告](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/MobVista_AppWall)
