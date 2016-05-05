@@ -15,7 +15,7 @@
 ```
 
 * 3.请把mobvista的res文件拷贝到自己的项目中  
-### 预加载,开发者可以在前一个页面调用预加载，这样在需要用广告的页面可以快速获取广告
+  预加载,开发者可以在前一个页面调用预加载，这样在需要用广告的页面可以快速获取广告
 ```java
    public void preloadWall(){
 	MobVistaSDK sdk = MobVistaSDKFactory.getMobVistaSDK();
