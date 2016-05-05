@@ -1,4 +1,4 @@
-## Appwall墙接入方法
+## Appwall墙接入方式
 
 * 1.添加appWall的jar到libs下
 ```
