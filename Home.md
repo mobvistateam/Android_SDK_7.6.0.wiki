@@ -38,4 +38,4 @@ The "M" version of MobvistaSDK.
 ```
 ## [接入Native广告](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/Mobvista_Native)
 ## [接入AppWall广告](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/MobVista_AppWall)
-## [接入Reward]广告]
+## [接入Reward]广告](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/Mobvista_Reward)
