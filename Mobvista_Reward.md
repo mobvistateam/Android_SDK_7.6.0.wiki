@@ -2,6 +2,8 @@
 
 * 1.导入以下几个jar到项目libs中
 ```
+ mobvista_reward.jar
+ mobvista_common.jar
  applovin-sdk-6.1.5.jar
  gson-2.3.1.jar（因为NativeX需要,MobivstaSDK并不需要）
  NativeXMonetizationSDK_v5.5.6.1.jar
