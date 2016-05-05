@@ -37,3 +37,36 @@ And in application tag, add the following service:'
     map.put(MobVistaConstans.PACKAGE_NAME_MANIFEST, "com.mobvista.mobvistademo");
     sdk.init(map, Application application);
 ```
+
+**Entity Detail: Campaign(广告数据结构)**
+```java
+
+    private String id;
+
+    private String appName;       //app name of this Campaign
+
+    private String appDesc;       //app description
+
+    private String iconUrl;       //icon url
+
+    private String imageUrl;      //image url
+	
+    public String adCall;        //the string to show in the clickbutton
+
+
+```
+
+## 混淆sdk
+建议开发者在混淆代码的时候添加如下代码到混淆规则中： 
+
+```
+-keepattributes Signature 
+-keepattributes *Annotation*
+-keep class com.mobvista.** {*; } 
+-keep interface com.mobvista.** {*; } 
+-keep class android.support.v4.** { *; }
+-dontwarn com.mobvista.**
+-keep class **.R$* {
+	public static final int mobvista*;
+}
+```
