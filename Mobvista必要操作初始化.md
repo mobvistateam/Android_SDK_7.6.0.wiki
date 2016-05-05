@@ -18,9 +18,18 @@
     <!-- These permissions are strongly recommended and will result in higher performance -->
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
 ```
-
-## SDK的初始化
-* 1.建议开发者在Application中初始化sdk，即调用
+* 3.配置sdk服务service，如下：
+And in application tag, add the following service:'
+```xml
+    <!-- MobvistaSDK *begin* -->
+    <service android:name="com.mobvista.msdk.shell.MVService" >
+            <intent-filter>
+                <action android:name="com.mobvista.msdk.download.action" />
+            </intent-filter>
+    </service>
+    <!-- MobvistaSDK *end* -->
+```
+* 4.建议开发者在Application中初始化sdk，即调用
 ```java
     MobVistaSDK sdk = MobVistaSDKFactory.getMobVistaSDK();
     Map<String,String> map = sdk.getMVConfigurationMap(String appId,String appKey)
