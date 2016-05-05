@@ -1,4 +1,4 @@
-##接入注意点:
+##接入SDK注意事项:
 * 1.导入必要jar到项目libs中
 ```
    mobvista_common.jar
