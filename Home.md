@@ -19,3 +19,4 @@ The "M" version of MobvistaSDK.
 ## [接入Native广告](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/Mobvista_Native)
 ## [接入AppWall广告](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/MobVista_AppWall)
 ## [接入Reward广告](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/Mobvista_Reward)
+## [开发者集成建议](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E9%9B%86%E6%88%90%E5%BB%BA%E8%AE%AE)
