@@ -24,6 +24,11 @@ public void preload(){
     preloadMap.put(MobVistaConstans.ID_MY_TARGET_AD_UNITID, "6590");//MyTarget id
     preloadMap.put(MobVistaConstans.PREIMAGE,true);//设置为true为预加载图片
     preloadMap.put(MobVistaConstans.PROPERTIES_UNIT_ID, "12");//unit
+     //请求广告category,一共有2种分类：game和app，category不是必传参数
+    preloadMap.put(MobVistaConstans.PROPERTIES_API_REUQEST_CATEGORY,
+                MobVistaConstans.API_REUQEST_CATEGORY_APP);
+  //preloadMap.put(MobVistaConstans.PROPERTIES_API_REUQEST_CATEGORY,
+  //                MobVistaConstans.API_REUQEST_CATEGORY_GAME)
     List<Template> list = new ArrayList<Template>();//为支持多模板需要添加的部分
     list.add(new Template(MobVistaConstans.TEMPLATE_BIG_IMG, 1));//支持大图模板，每次获取1条
     list.add(new Template(MobVistaConstans.TEMPLATE_MULTIPLE_IMG, 1));//支持多图模板，每次获取1条
@@ -67,6 +72,11 @@ Sample：
   Map<String,Object> properties = MvNativeHandler.getNativeProperties("12");
   properties.put(MobVistaConstans.ID_FACE_BOOK_PLACEMENT, "1611993839047594_1614040148842963");  
   properties.put(MobVistaConstans.ID_MY_TARGET_AD_UNITID, "6590");//如果集成有mytarget，请添加mytarget的unitId
+  //请求广告category,一共有2种分类：game和app，category不是必传参数
+  preloadMap.put(MobVistaConstans.PROPERTIES_API_REUQEST_CATEGORY,
+               MobVistaConstans.API_REUQEST_CATEGORY_APP);
+ //preloadMap.put(MobVistaConstans.PROPERTIES_API_REUQEST_CATEGORY,
+  //                MobVistaConstans.API_REUQEST_CATEGORY_GAME)
   nativeHandle = new MvNativeHandler(properties, this);
   nativeHandle.addTemplate(new Template(MobVistaConstans.TEMPLATE_BIG_IMG, 1));//该广告位支持大图模板
   nativeHandle.addTemplate(new Template(MobVistaConstans.TEMPLATE_MULTIPLE_IMG, 1));// 该广告位支持多图模板
