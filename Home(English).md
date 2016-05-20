@@ -20,3 +20,13 @@ The "M" version of MobvistaSDK.
 ***
 8.File download some of the individual into a jar, reduce the volume (download.jar is not required to join the part must be added. Return of advertising is APK, without the jar can also download is complete, if the jar, user experience will be better)
 ***
+
+[Necessary-Matters](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/Mobvista-Necessary-Matters)
+
+[Native](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/Mobvista_Native(English))
+
+[AppWall](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/MobVista_AppWall(English))
+
+[RewardVideo](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/Mobvista_Reward(English))
+
+[Developer integration recommendations](https://github.com/mobvistateam/Android_SDK_7.6.0/wiki/Developer-integration-recommendations)
